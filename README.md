@@ -1,0 +1,2 @@
+# CemmScript
+basic roblox script
